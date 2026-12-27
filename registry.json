@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24T04:06:21.237Z",
+  "updatedAt": "2026-12-27T13:07:06.156Z",
   "plugins": [
+    {
+      "id": "paper",
+      "name": "Paper",
+      "version": "1.0.0",
+      "description": "Warm paper and ink: cream pages, brown-black text and serif headings, for reading and writing for hours.",
+      "author": "better-vault",
+      "icon": "book",
+      "tags": [
+        "theme",
+        "mod",
+        "reading",
+        "serif"
+      ],
+      "permissions": [],
+      "adds": {
+        "studioTools": 0,
+        "panels": 0,
+        "mods": 1,
+        "theme": true,
+        "graphStyles": 0
+      },
+      "bundle": "dist/paper-1.0.0.bvplugin.json",
+      "sha256": "f9e20c4624480314e97490369cca7815443b6d02196ee535de91247350121f70",
+      "size": 1321,
+      "repo": "better-vault/plugin-paper",
+      "commit": "55b0a49aa9d45d77010aef78a6d077c210fa0204",
+      "owner": "better-vault",
+      "ownerType": "organization",
+      "stars": 1,
+      "cover": "assets/paper/cover.png",
+      "screenshots": [
+        "assets/paper/screenshots/1.png",
+        "assets/paper/screenshots/2.png"
+      ],
+      "updatedAt": "2026-11-23T20:37:32.268Z"
+    },
     {
       "id": "notebook-stats",
       "name": "Notebook stats",
@@ -36,42 +72,6 @@
       "screenshots": [
         "assets/notebook-stats/screenshots/1.png",
         "assets/notebook-stats/screenshots/2.png"
-      ],
-      "updatedAt": "2026-11-23T20:37:32.268Z"
-    },
-    {
-      "id": "paper",
-      "name": "Paper",
-      "version": "1.0.0",
-      "description": "Warm paper and ink: cream pages, brown-black text and serif headings, for reading and writing for hours.",
-      "author": "better-vault",
-      "icon": "book",
-      "tags": [
-        "theme",
-        "mod",
-        "reading",
-        "serif"
-      ],
-      "permissions": [],
-      "adds": {
-        "studioTools": 0,
-        "panels": 0,
-        "mods": 1,
-        "theme": true,
-        "graphStyles": 0
-      },
-      "bundle": "dist/paper-1.0.0.bvplugin.json",
-      "sha256": "f9e20c4624480314e97490369cca7815443b6d02196ee535de91247350121f70",
-      "size": 1321,
-      "repo": "better-vault/plugin-paper",
-      "commit": "55b0a49aa9d45d77010aef78a6d077c210fa0204",
-      "owner": "better-vault",
-      "ownerType": "organization",
-      "stars": 0,
-      "cover": "assets/paper/cover.png",
-      "screenshots": [
-        "assets/paper/screenshots/1.png",
-        "assets/paper/screenshots/2.png"
       ],
       "updatedAt": "2026-11-23T20:37:32.268Z"
     },
